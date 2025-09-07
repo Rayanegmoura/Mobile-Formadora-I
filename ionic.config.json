@@ -1,0 +1,7 @@
+{
+  "name": "Formadora I",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}
